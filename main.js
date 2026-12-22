@@ -55,6 +55,6 @@
 // console.log(shop["work time"]);
 
 //10
-let nums = { a: 7, b: 5 }
+// let nums = { a: 7, b: 5 }
 
-console.log(nums['a']+nums['b']);
+// console.log(nums['a']+nums['b']);
